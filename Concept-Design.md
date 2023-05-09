@@ -9,3 +9,11 @@
 
 # Function tree
 <img src="https://github.com/bhaskarvk22/sample/blob/main/Screenshot%202023-05-08%20211230.png" width="500" height="400">|
+
+# Morphological chart
+|Sl|Subfunction|mean 1|mean 2|mean 3|mean 4|
+|--|-----------|------|------|------|------| 
+|1|storage|conical|box|bowl|cylindrical|
+|2|indication|sound|vibration|light|| 
+|3|clean|broom|strainer|air|vibration| 
+|4|build material|plastic|metal|iron|aluminium|  

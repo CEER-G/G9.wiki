@@ -7,4 +7,4 @@
 |user of standrad parts|8|
 |cost|2|
 
-## write pugh chart for 4 alternative designs
+## Pugh chart for 4 alternative designs

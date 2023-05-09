@@ -12,7 +12,8 @@ A NGO needs grain filtering system for food processing
 |5|How many kg should be filter per hour|at least 10kg||Y|||
 |6|should the machine be user friendly|yes|Y||||
 |7|how much machine cost|try to make within 5k||||Y|
-|8|what other features are expected|it should have a indicator to signal process completion||Y|||     
+|8|what other features are expected|it should have a indicator to signal process completion||Y||| 
+    
      
 
 

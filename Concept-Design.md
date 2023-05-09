@@ -8,3 +8,4 @@
 |1|machine be user friendly| yes|
 
 # Function tree
+<img src="" width="500" height="400">|

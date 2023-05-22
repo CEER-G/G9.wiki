@@ -15,7 +15,10 @@
 |(-) score||	0|	4|	2 |	4|
 |Total score||	0|	36|	50|	32|
 ## Selected Concept-
-![IMG_20230518_193620](https://github.com/CEER-G/G8/assets/127647217/a8324212-751f-46d5-8983-003546f6ed62)
+![image](https://github.com/CEER-G/G9/assets/131332383/935aaede-c3af-41f4-bf2d-06fc2c2b75be)
+
+
+
 ## Interaction details-
 |subsystem 1|subsystem 2|subsystem 3|subsystem 4|
 |-----------|-----------|-----------|------------|

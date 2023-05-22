@@ -27,8 +27,21 @@
 |Material|Yes|No|Yes|
 
 |subsystem 2|subsystem 1|subsystem 3|subsystem 4|
+|-----------|-----------|-----------|------------
+|spatial|No|No|No|
+|Data|No|Yes|No|
+|Material|Yes|No|Yes|
+
+|subsystem 3|subsystem 1|subsystem 2|subsystem 4|
 |-----------|-----------|-----------|------------|
 |spatial|No|No|No|
 |Data|No|Yes|No|
+|Material|Yes|No|Yes|
+
+|subsystem 4|subsystem 1|subsystem 2|subsystem 3|
+|-----------|-----------|-----------|------------|
+|spatial|No|No|No|
+|Data|No|Yes|No|
+|Material|Yes|No|Yes|
 |Material|Yes|No|Yes|
 

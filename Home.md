@@ -15,7 +15,7 @@
 |(-) score||	0|	4|	2 |	4|
 |Total score||	0|	36|	50|	32|
 ## Selected Concept-
-![image](https://github.com/CEER-G/G9/assets/131332383/935aaede-c3af-41f4-bf2d-06fc2c2b75be)
+https://github.com/CEER-G/G9/blob/main/WhatsApp%20Image%202023-05-21%20at%206.40.35%20PM%20(1).jpeg
 
 
 
